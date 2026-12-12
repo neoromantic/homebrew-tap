@@ -10,22 +10,22 @@ class AiUsage < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/neoromantic/ai-usage/releases/download/v0.14.1/ai-usage_darwin_arm64"
-      sha256 "f5f0c491de10f3bf2b3866d39d4b01272cd5b5a7939af1e202edb0b74e6d5da3"
+      url "https://github.com/neoromantic/ai-usage/releases/download/v0.15.0/ai-usage_darwin_arm64"
+      sha256 "5910069057830f53f16c824fda8b3c15c9498adbf46f945c2cf83a50e04200aa"
     end
     on_intel do
-      url "https://github.com/neoromantic/ai-usage/releases/download/v0.14.1/ai-usage_darwin_amd64"
-      sha256 "c2247afdea0ca23f9fec77792ebdae3416ac8e7c071bb5bf3dbc76a4ca0d57d7"
+      url "https://github.com/neoromantic/ai-usage/releases/download/v0.15.0/ai-usage_darwin_amd64"
+      sha256 "d3e9889a22e8c95f5b9dee843b39b0da5e68def666e74bd7aed23f9ed52a73f4"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/neoromantic/ai-usage/releases/download/v0.14.1/ai-usage_linux_arm64"
-      sha256 "60f920d19400643e9c403d3cdb674e7dd3170c75e1664f67e8f7e2413f792fad"
+      url "https://github.com/neoromantic/ai-usage/releases/download/v0.15.0/ai-usage_linux_arm64"
+      sha256 "46e577c055eceb7d3ecc2d470ab2d6f4f8594de1c77e8a9eb58aa70861b3c2af"
     end
     on_intel do
-      url "https://github.com/neoromantic/ai-usage/releases/download/v0.14.1/ai-usage_linux_amd64"
-      sha256 "e702cf7fbf1cd327f2af11dcad6af46372985dd0a5b3cb2813de41120eefa292"
+      url "https://github.com/neoromantic/ai-usage/releases/download/v0.15.0/ai-usage_linux_amd64"
+      sha256 "f0150ee5120461782128823cdc718780e03d4a0f70b8eecf1a8f34255e2181a4"
     end
   end
 
