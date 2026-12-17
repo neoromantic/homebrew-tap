@@ -10,27 +10,27 @@ class Tg < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/neoromantic/telegram-sync-cli/releases/download/v0.18.0/tg-darwin-arm64"
-      sha256 "52e176bc7b5e12907640bebf9ec2654b1e2b488315dcc2c461472ee4679674e9"
+      url "https://github.com/neoromantic/telegram-sync-cli/releases/download/v0.18.1/tg-darwin-arm64"
+      sha256 "cabde22ac924967ec7880e388b440f035766c7b15b2e8cc3a09362739dffeca2"
     end
     on_intel do
-      url "https://github.com/neoromantic/telegram-sync-cli/releases/download/v0.18.0/tg-darwin-x64"
-      sha256 "91d5d4f5b912aa60bf8d759c38d49edda58877b41932cffb22160aacf873dec7"
+      url "https://github.com/neoromantic/telegram-sync-cli/releases/download/v0.18.1/tg-darwin-x64"
+      sha256 "d1bc2a00ea80659d77351c2e941ab530a45a1c295098049ed647f4e72d08dcb7"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/neoromantic/telegram-sync-cli/releases/download/v0.18.0/tg-linux-arm64"
-      sha256 "5e3ad627d95e8f86520e77334942ccd78f0e614bee022bd31fbbba0247f084d0"
+      url "https://github.com/neoromantic/telegram-sync-cli/releases/download/v0.18.1/tg-linux-arm64"
+      sha256 "c68df85980b1f65e42f3ce7b0a201f32db664d1357c80df896257bf68b2339ab"
     end
     on_intel do
-      url "https://github.com/neoromantic/telegram-sync-cli/releases/download/v0.18.0/tg-linux-x64"
-      sha256 "8f3d6e6f1c0c0861bb4507605c95f7fedba6a4035f3743561a8de97e73413fef"
+      url "https://github.com/neoromantic/telegram-sync-cli/releases/download/v0.18.1/tg-linux-x64"
+      sha256 "f0a3ef5c15132892b6b326cc0fb9389907127ed23a44c18d97cad50a408157bb"
     end
   end
 
   resource "notice" do
-    url "https://github.com/neoromantic/telegram-sync-cli/releases/download/v0.18.0/NOTICE"
+    url "https://github.com/neoromantic/telegram-sync-cli/releases/download/v0.18.1/NOTICE"
     sha256 "d4e4918ec37b431c876bdd902a67113fb8da7819c29906c47afc202f678755c0"
   end
 
