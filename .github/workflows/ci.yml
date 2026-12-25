@@ -67,6 +67,15 @@ jobs:
         id: brew
         uses: Homebrew/actions/setup-homebrew@4790763c0a3ba4036f72634dc079c4a7dfcd4878 # 2026.10.19.1
 
+      # brew style and brew audit install Homebrew's own RubyGems first, some with native extensions.
+      # One cache per job: each installs its own gem groups.
+      - name: Cache Homebrew's RubyGems
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ${{ steps.brew.outputs.gems-path }}
+          key: ${{ runner.os }}-gems-${{ github.job }}-${{ steps.brew.outputs.gems-hash }}
+          restore-keys: ${{ runner.os }}-gems-${{ github.job }}-
+
       - name: brew style
         env:
           TAP: ${{ steps.brew.outputs.tap-name }}
@@ -88,6 +97,13 @@ jobs:
       - name: Set up Homebrew
         id: brew
         uses: Homebrew/actions/setup-homebrew@4790763c0a3ba4036f72634dc079c4a7dfcd4878 # 2026.10.19.1
+
+      - name: Cache Homebrew's RubyGems
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ${{ steps.brew.outputs.gems-path }}
+          key: ${{ runner.os }}-gems-${{ github.job }}-${{ steps.brew.outputs.gems-hash }}
+          restore-keys: ${{ runner.os }}-gems-${{ github.job }}-
 
       - name: Trust the tap
         env:
