@@ -1,5 +1,5 @@
 class AiUsage < Formula
-  desc "Quota left and token use for Claude Code, Codex, and Grok, per machine and team"
+  desc "Claude Code, Codex, Grok, and Antigravity quota and tokens per machine and team"
   homepage "https://github.com/neoromantic/ai-usage"
   license "MIT"
 
@@ -10,22 +10,22 @@ class AiUsage < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/neoromantic/ai-usage/releases/download/v0.16.0/ai-usage_darwin_arm64"
-      sha256 "f163f6ecd6a7330c4dda08f828e8f0f446c3669a105369a5237ef422f92438ea"
+      url "https://github.com/neoromantic/ai-usage/releases/download/v0.16.1/ai-usage_darwin_arm64"
+      sha256 "4c30db2cad225728112c39f3f8b6c06cab055c5f198969c7c79e60960b9e66b2"
     end
     on_intel do
-      url "https://github.com/neoromantic/ai-usage/releases/download/v0.16.0/ai-usage_darwin_amd64"
-      sha256 "4f5a86eb967356fefc80d43697e4f588153a439d462b46d46bf1c68acf5112c5"
+      url "https://github.com/neoromantic/ai-usage/releases/download/v0.16.1/ai-usage_darwin_amd64"
+      sha256 "dc003c62eb4c003d0163700ced2e086e161226c576e69cda1b2775830e946310"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/neoromantic/ai-usage/releases/download/v0.16.0/ai-usage_linux_arm64"
-      sha256 "ed638eea75dbefbdc7bfc6a8981646790b4b9f43f5cf9a0528790eaaab603b73"
+      url "https://github.com/neoromantic/ai-usage/releases/download/v0.16.1/ai-usage_linux_arm64"
+      sha256 "726daa4f30d48d1873b6abf44c3037125118ebfa66f8bf23e022794f777d41a4"
     end
     on_intel do
-      url "https://github.com/neoromantic/ai-usage/releases/download/v0.16.0/ai-usage_linux_amd64"
-      sha256 "9025a79871d264b40184abd3c19562c81d7ca6b9faeac2707603068504740662"
+      url "https://github.com/neoromantic/ai-usage/releases/download/v0.16.1/ai-usage_linux_amd64"
+      sha256 "ab1b4ed66ec739159edcff3f51becfd45c437895a16b3a1e1554f97a00fb7105"
     end
   end
 
